@@ -1,7 +1,7 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Iulia\\Desktop\\TSS\\UnitTests\\UnitTests.csproj": {}
+    "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\UnitTests\\UnitTests.csproj": {}
   },
   "projects": {
     "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\TSS.csproj": {
@@ -346,14 +346,14 @@
         }
       }
     },
-    "C:\\Users\\Iulia\\Desktop\\TSS\\UnitTests\\UnitTests.csproj": {
+    "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\UnitTests\\UnitTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Iulia\\Desktop\\TSS\\UnitTests\\UnitTests.csproj",
+        "projectUniqueName": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\UnitTests\\UnitTests.csproj",
         "projectName": "UnitTests",
-        "projectPath": "C:\\Users\\Iulia\\Desktop\\TSS\\UnitTests\\UnitTests.csproj",
+        "projectPath": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\UnitTests\\UnitTests.csproj",
         "packagesPath": "C:\\Users\\Iulia\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Iulia\\Desktop\\TSS\\UnitTests\\obj\\",
+        "outputPath": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\UnitTests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -399,10 +399,6 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
-            "Bogus": {
-              "target": "Package",
-              "version": "[35.6.5, )"
-            },
             "Microsoft.NET.Test.Sdk": {
               "target": "Package",
               "version": "[17.14.0, )"

@@ -1,0 +1,23 @@
+Summary
+  Generated on: 12/9/2026 - 12:09:59 AM
+  Coverage date: 12/9/2026 - 12:08:05 AM
+  Parser: Cobertura
+  Assemblies: 1
+  Classes: 1
+  Files: 1
+  Line coverage: 100%
+  Covered lines: 62
+  Uncovered lines: 0
+  Coverable lines: 62
+  Total lines: 116
+  Branch coverage: 97.9% (47 of 48)
+  Covered branches: 47
+  Total branches: 48
+  Method coverage: 100% (3 of 3)
+  Full method coverage: 100% (3 of 3)
+  Covered methods: 3
+  Fully covered methods: 3
+  Total methods: 3
+
+TSS                100%
+  FraudDetector    100%

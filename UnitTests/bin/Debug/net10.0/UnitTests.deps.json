@@ -8,7 +8,6 @@
     ".NETCoreApp,Version=v10.0": {
       "UnitTests/1.0.0": {
         "dependencies": {
-          "Bogus": "35.6.5",
           "Microsoft.NET.Test.Sdk": "17.14.0",
           "NUnit": "4.3.2",
           "NUnit3TestAdapter": "5.0.0",
@@ -16,15 +15,6 @@
         },
         "runtime": {
           "UnitTests.dll": {}
-        }
-      },
-      "Bogus/35.6.5": {
-        "runtime": {
-          "lib/net6.0/Bogus.dll": {
-            "assemblyVersion": "35.6.5.0",
-            "fileVersion": "35.6.5.0",
-            "localPath": "Bogus.dll"
-          }
         }
       },
       "Microsoft.ApplicationInsights/2.22.0": {
@@ -689,13 +679,6 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
-    },
-    "Bogus/35.6.5": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-2FGZn+aAVHjmCgClgmGkTDBVZk0zkLvAKGaxEf5JL6b3i9JbHTE4wnuY4vHCuzlCmJdU6VZjgDfHwmYkQF8VAA==",
-      "path": "bogus/35.6.5",
-      "hashPath": "bogus.35.6.5.nupkg.sha512"
     },
     "Microsoft.ApplicationInsights/2.22.0": {
       "type": "package",
