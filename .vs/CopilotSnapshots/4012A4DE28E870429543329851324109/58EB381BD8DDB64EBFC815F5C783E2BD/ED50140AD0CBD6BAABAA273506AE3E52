@@ -1,0 +1,12 @@
+﻿using Bogus;
+
+namespace UnitTests
+{
+    public static class TestHelper
+    {
+        public static Faker<Transaction> Transactionfaker()
+        {
+            return new Faker<Transaction>().RuleFor(Amount: (1, 1000)); countryCode:; isauthorie: Random.bool())
+        }
+    }
+}

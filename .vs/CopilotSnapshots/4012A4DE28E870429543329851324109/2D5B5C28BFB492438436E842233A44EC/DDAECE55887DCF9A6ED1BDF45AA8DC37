@@ -1,0 +1,238 @@
+﻿using NUnit.Framework;
+
+namespace UnitTests
+{
+    [TestFixture]
+    public class EquivalencePartitioningTests
+    {
+        public List<Transaction>? transactions
+
+        [SetUp]
+        public void SetUp()
+        {
+            transactions = new List<Transaction>() { new Transaction(100m, "RO", true) };
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenTransactionsListIsNull_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions = null;
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenTransactionsListIsEmpty_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions = new List<Transaction>();
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenTransactionsListIsBig_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions = TestHelper.TransactionFaker().Generate(101);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenAccountBalanceIsNegative_ReturnsInvalidInput()
+        {
+            // Arrange
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, -1, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenDailyLimitIsZero_ReturnsInvalidInput()
+        {
+            // Arrange
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 0);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenDailyLimitIsNegative_ReturnsInvalidInput()
+        {
+            // Arrange
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, -1);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenTransactionIsNull_ReturnsInvalidInput()
+        {
+            // Arrange
+            List<Transaction> transactions = TestHelper.TransactionFaker().Generate(10);
+            transactions[0] = null!;
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenAmountIsZero_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions[0] = new Transaction(0, "US", true);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenAmountIsNegative_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions[0] = new Transaction(-1, "US", true);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenAmountIsGreaterThanLimit_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions[0] = new Transaction(2000000000m, "US", true);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenCountryCodeIsNull_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions[0] = new Transaction(100m, null!, true);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenCountryCodeIsEmpty_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions[0] = new Transaction(100m, "", true);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenCountryCodeHasLength1_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions[0] = new Transaction(100m, "I", true);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenCountryCodeHasLength3_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions[0] = new Transaction(100m, "USA", true);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenCountryCodeHasUpperAndLowerCasing_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions[0] = new Transaction(100m, "Us", true);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+
+        [Test]
+        public void AnalyzeTransactions_WhenCountryCodeHasDigits_ReturnsInvalidInput()
+        {
+            // Arrange
+            transactions[0] = new Transaction(100m, "U1", true);
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 1000m, 1000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+    }
+}

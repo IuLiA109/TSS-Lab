@@ -1,0 +1,20 @@
+﻿namespace UnitTests
+{
+    [TestFixture]
+    public class EquivalencePartitioningTests
+    {
+        [Test]
+        public void AnalyzeTransactions_WhenTransactionsListIsNull_ReturnsInvalidInput()
+        {
+            // Arrange
+            List<Transaction>? transactions = null;
+            FraudResult expectedResult = FraudResult.InvalidInput;
+
+            // Act
+            FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 10000m, 5000m);
+
+            // Assert
+            Assert.That(result, Is.EqualTo(expectedResult));
+        }
+    }
+}
