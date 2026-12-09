@@ -28,5 +28,25 @@ namespace UnitTests
             Assert.That(original, Is.EqualTo(FraudResult.Normal));
             Assert.That(mutant, Is.EqualTo(original));
         }
+
+        [Test]
+        public void EquivalentMutant_OnRepresentativeInputs_MatchesOriginal()
+        {
+            var inputs = new (List<Transaction>? Transactions, decimal Balance, decimal Limit)[]
+            {
+                (null, 1000m, 500m),
+                ([], 1000m, 500m),
+                ([new(100m, "US", true)], 1000m, 500m),
+                ([new(600m, "US", true)], 1000m, 500m),
+                ([new(1100m, "US", true)], 1000m, 2000m),
+            };
+
+            foreach (var (transactions, balance, limit) in inputs)
+            {
+                FraudResult original = FraudDetector.AnalyzeTransactions(transactions, balance, limit);
+                FraudResult mutant = FraudDetectorMutants.AnalyzeTransactions_EquivalentMutant(transactions, balance, limit);
+                Assert.That(mutant, Is.EqualTo(original));
+            }
+        }
     }
 }

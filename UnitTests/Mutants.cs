@@ -1,5 +1,62 @@
 public static class FraudDetectorMutants
 {
+    // equivalent mutant (ordin 1)
+    // Original: transactions.Count == 0
+    // Mutant:   transactions.Count <= 0 (ROR: == replaced with <=)
+    public static FraudResult AnalyzeTransactions_EquivalentMutant(
+        List<Transaction>? transactions,
+        decimal accountBalance,
+        decimal dailyLimit)
+    {
+        if (transactions is null || transactions.Count <= 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 0)
+        {
+            return FraudResult.InvalidInput;
+        }
+
+        decimal totalAmount = 0;
+        int unauthorizedCount = 0;
+        int highRiskCount = 0;
+
+        foreach (Transaction? transaction in transactions)
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+            {
+                return FraudResult.InvalidInput;
+            }
+
+            totalAmount += transaction.Amount;
+
+            if (!transaction.IsAuthorized)
+            {
+                unauthorizedCount++;
+
+                if (transaction.Amount > 5000m)
+                {
+                    highRiskCount++;
+                }
+            }
+        }
+
+        bool rapidCountryChange = HasRapidCountryChange(transactions);
+        bool exceedsBalance = totalAmount > accountBalance;
+        bool multipleHighRisk = highRiskCount > 1;
+        bool exceedsDailyLimit = totalAmount > dailyLimit;
+        bool multipleUnauthorized = unauthorizedCount > 1;
+
+        if (exceedsBalance || multipleHighRisk || rapidCountryChange)
+        {
+            return FraudResult.Blocked;
+        }
+
+        if (exceedsDailyLimit || multipleUnauthorized)
+        {
+            return FraudResult.Suspicious;
+        }
+
+        return FraudResult.Normal;
+    }
+
     // Mutant 1 (killed)
     // Original: bool exceedsDailyLimit = totalAmount > dailyLimit;
     // Mutant:   bool exceedsDailyLimit = totalAmount < dailyLimit;
