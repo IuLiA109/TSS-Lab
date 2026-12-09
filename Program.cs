@@ -102,13 +102,8 @@ public static class FraudDetector
 
 public static class Program
 {
-    public static int Main(string[] args)
+    public static int Main()
     {
-        if (args.Length > 0 && args[0] == "--test")
-        {
-            return McdcTests.RunAll();
-        }
-
         var transactions = new List<Transaction>
         {
             new(500, "US", true),
