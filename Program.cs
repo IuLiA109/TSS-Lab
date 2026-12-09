@@ -1,4 +1,4 @@
-﻿public enum FraudResult
+public enum FraudResult
 {
     InvalidInput,
     Normal,
@@ -102,8 +102,13 @@ public static class FraudDetector
 
 public static class Program
 {
-    public static void Main(string[] args)
+    public static int Main(string[] args)
     {
+        if (args.Length > 0 && args[0] == "--test")
+        {
+            return McdcTests.RunAll();
+        }
+
         var transactions = new List<Transaction>
         {
             new(500, "US", true),
@@ -112,5 +117,6 @@ public static class Program
 
         FraudResult result = FraudDetector.AnalyzeTransactions(transactions, 10000, 5000);
         Console.WriteLine($"Fraud analysis result: {result}");
+        return 0;
     }
 }
