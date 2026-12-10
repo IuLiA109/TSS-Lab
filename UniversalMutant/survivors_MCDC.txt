@@ -1,0 +1,621 @@
+===== FraudDetector.mutant.21.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.21.CS
+***** FraudDetector.cs
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.21.CS
+    {
+        if (transactions is null || transactions.Count <= 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+*****
+
+
+===== FraudDetector.mutant.25.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.25.CS
+***** FraudDetector.cs
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.25.CS
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit == 
+0)
+*****
+
+
+===== FraudDetector.mutant.33.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.33.CS
+***** FraudDetector.cs
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.33.CS
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance <= 0 || dailyLimit <=
+ 0)
+        {
+*****
+
+
+===== FraudDetector.mutant.41.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.41.CS
+***** FraudDetector.cs
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.41.CS
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count >= 100 || accountBalance < 0 || dailyLimit <=
+ 0)
+        {
+*****
+
+
+===== FraudDetector.mutant.47.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.47.CS
+***** FraudDetector.cs
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.47.CS
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 1 || dailyLimit <= 
+0)
+*****
+
+
+===== FraudDetector.mutant.48.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.48.CS
+***** FraudDetector.cs
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.48.CS
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+1)
+        {
+*****
+
+
+===== FraudDetector.mutant.55.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.55.CS
+***** FraudDetector.cs
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.55.CS
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < (0+1) || dailyLimit
+ <= 0)
+        {
+*****
+
+
+===== FraudDetector.mutant.56.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.56.CS
+***** FraudDetector.cs
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.56.CS
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+(0+1))
+        {
+*****
+
+
+===== FraudDetector.mutant.58.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.58.CS
+***** FraudDetector.cs
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > 100 || accountBalance < 0 || dailyLimit <= 
+0)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.58.CS
+    {
+        if (transactions is null || transactions.Count == 0 || transactions.Count > (100-1) || accountBalance < 0 || dailyLimit
+ <= 0)
+        {
+*****
+
+
+===== FraudDetector.mutant.74.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.74.CS
+***** FraudDetector.cs
+
+        decimal totalAmount = 0;
+        int unauthorizedCount = 0;
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.74.CS
+
+        decimal totalAmount = -1;
+        int unauthorizedCount = 0;
+*****
+
+
+===== FraudDetector.mutant.76.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.76.CS
+***** FraudDetector.cs
+
+        decimal totalAmount = 0;
+        int unauthorizedCount = 0;
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.76.CS
+
+        decimal totalAmount = (0-1);
+        int unauthorizedCount = 0;
+*****
+
+
+===== FraudDetector.mutant.95.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.95.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.95.CS
+        {
+            if (transaction is null || transaction.Amount == 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.106.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.106.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.106.CS
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount >= 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.110.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.110.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.110.CS
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_0_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.111.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.111.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.111.CS
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_0_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.112.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.112.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.112.CS
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_0m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.113.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.113.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.113.CS
+        {
+            if (transaction is null || transaction.Amount <= 1 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.114.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.114.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.114.CS
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_1_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.115.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.115.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.115.CS
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_1_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.116.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.116.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.116.CS
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_1m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.122.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.122.CS
+***** FraudDetector.cs
+        {
+            if (transaction is null || transaction.Amount <= 0 || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.122.CS
+        {
+            if (transaction is null || transaction.Amount <= (0+1) || transaction.Amount > 1_000_000_000m ||
+                !IsValidCountryCode(transaction.CountryCode))
+*****
+
+
+===== FraudDetector.mutant.142.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.142.CS
+***** FraudDetector.cs
+                return FraudResult.InvalidInput;
+            }
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.142.CS
+                return FraudResult.InvalidInput;
+                break;
+            }
+*****
+
+
+===== FraudDetector.mutant.143.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.143.CS
+***** FraudDetector.cs
+                return FraudResult.InvalidInput;
+            }
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.143.CS
+                return FraudResult.InvalidInput;
+                continue;
+            }
+*****
+
+
+===== FraudDetector.mutant.150.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.150.CS
+***** FraudDetector.cs
+
+            totalAmount += transaction.Amount;
+
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.150.CS
+
+            totalAmount =+ transaction.Amount;
+
+*****
+
+
+===== FraudDetector.mutant.171.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.171.CS
+***** FraudDetector.cs
+
+                if (transaction.Amount > 5000m)
+                {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.171.CS
+
+                if (transaction.Amount >= 5000m)
+                {
+*****
+
+
+===== FraudDetector.mutant.193.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.193.CS
+***** FraudDetector.cs
+                    highRiskCount++;
+                }
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.193.CS
+                    highRiskCount++;
+                    continue;
+                }
+*****
+
+
+===== FraudDetector.mutant.195.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.195.CS
+***** FraudDetector.cs
+                }
+            }
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.195.CS
+                }
+                continue;
+            }
+*****
+
+
+===== FraudDetector.mutant.197.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.197.CS
+***** FraudDetector.cs
+            }
+        }
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.197.CS
+            }
+            continue;
+        }
+*****
+
+
+===== FraudDetector.mutant.204.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.204.CS
+***** FraudDetector.cs
+        bool rapidCountryChange = HasRapidCountryChange(transactions);
+        bool exceedsBalance = totalAmount > accountBalance;
+        bool multipleHighRisk = highRiskCount > 1;
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.204.CS
+        bool rapidCountryChange = HasRapidCountryChange(transactions);
+        bool exceedsBalance = totalAmount >= accountBalance;
+        bool multipleHighRisk = highRiskCount > 1;
+*****
+
+
+===== FraudDetector.mutant.275.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.275.CS
+***** FraudDetector.cs
+    {
+        if (transactions.Count < 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.275.CS
+    {
+        if (transactions.Count > 3)
+        {
+*****
+
+
+===== FraudDetector.mutant.279.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.279.CS
+***** FraudDetector.cs
+    {
+        if (transactions.Count < 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.279.CS
+    {
+        if (transactions.Count != 3)
+        {
+*****
+
+
+===== FraudDetector.mutant.280.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.280.CS
+***** FraudDetector.cs
+    {
+        if (transactions.Count < 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.280.CS
+    {
+        if (transactions.Count < 0)
+        {
+*****
+
+
+===== FraudDetector.mutant.281.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.281.CS
+***** FraudDetector.cs
+    {
+        if (transactions.Count < 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.281.CS
+    {
+        if (transactions.Count < 1)
+        {
+*****
+
+
+===== FraudDetector.mutant.282.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.282.CS
+***** FraudDetector.cs
+    {
+        if (transactions.Count < 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.282.CS
+    {
+        if (transactions.Count < -1)
+        {
+*****
+
+
+===== FraudDetector.mutant.284.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.284.CS
+***** FraudDetector.cs
+    {
+        if (transactions.Count < 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.284.CS
+    {
+        if (transactions.Count < (3-1))
+        {
+*****
+
+
+===== FraudDetector.mutant.302.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.302.CS
+***** FraudDetector.cs
+        var index = 0;
+        while (index <= transactions.Count - 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.302.CS
+        var index = 0;
+        while (index <= transactions.Count % 3)
+        {
+*****
+
+
+===== FraudDetector.mutant.303.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.303.CS
+***** FraudDetector.cs
+        var index = 0;
+        while (index <= transactions.Count - 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.303.CS
+        var index = 0;
+        while (index == transactions.Count - 3)
+        {
+*****
+
+
+===== FraudDetector.mutant.318.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.318.CS
+***** FraudDetector.cs
+        while (index <= transactions.Count - 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.318.CS
+        while (index <= transactions.Count - 3)
+        break;
+        {
+*****
+
+
+===== FraudDetector.mutant.320.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.320.CS
+***** FraudDetector.cs
+        var index = 0;
+        while (index <= transactions.Count - 3)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.320.CS
+        var index = 0;
+        if (index <= transactions.Count - 3)
+        {
+*****
+
+
+===== FraudDetector.mutant.374.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.374.CS
+***** FraudDetector.cs
+
+            if (!string.Equals(country1, country2, StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(country2, country3, StringComparison.OrdinalIgnoreCase) &&
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.374.CS
+
+            if (!string.Equals ( country2,country1, StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(country2, country3, StringComparison.OrdinalIgnoreCase) &&
+*****
+
+
+===== FraudDetector.mutant.390.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.390.CS
+***** FraudDetector.cs
+            if (!string.Equals(country1, country2, StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(country2, country3, StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(country1, country3, StringComparison.OrdinalIgnoreCase))
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.390.CS
+            if (!string.Equals(country1, country2, StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals ( country3,country2, StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(country1, country3, StringComparison.OrdinalIgnoreCase))
+*****
+
+
+===== FraudDetector.mutant.404.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.404.CS
+***** FraudDetector.cs
+                !string.Equals(country2, country3, StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(country1, country3, StringComparison.OrdinalIgnoreCase))
+            {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.404.CS
+                !string.Equals(country2, country3, StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals ( country3,country1, StringComparison.OrdinalIgnoreCase))
+            {
+*****
+
+
+===== FraudDetector.mutant.408.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.408.CS
+***** FraudDetector.cs
+                return true;
+            }
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.408.CS
+                return true;
+                break;
+            }
+*****
+
+
+===== FraudDetector.mutant.409.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.409.CS
+***** FraudDetector.cs
+                return true;
+            }
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.409.CS
+                return true;
+                continue;
+            }
+*****
+
+
+===== FraudDetector.mutant.410.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.410.CS
+***** FraudDetector.cs
+            }
+
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.410.CS
+            }
+            break;
+
+*****
+
+
+===== FraudDetector.mutant.421.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.421.CS
+***** FraudDetector.cs
+            index++;
+        }
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.421.CS
+            index++;
+            break;
+        }
+*****
+
+
+===== FraudDetector.mutant.422.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.422.CS
+***** FraudDetector.cs
+            index++;
+        }
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.422.CS
+            index++;
+            continue;
+        }
+*****
+
+
+===== FraudDetector.mutant.436.cs =====
+Comparing files FraudDetector.cs and ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.436.CS
+***** FraudDetector.cs
+    {
+        if (string.IsNullOrEmpty(countryCode) || countryCode.Length != 2)
+        {
+***** ..\UM_MUTANTS\FRAUDDETECTOR.MUTANT.436.CS
+    {
+        if (string.IsNullOrEmpty(countryCode) || countryCode.Length > 2)
+        {
+*****
+
+

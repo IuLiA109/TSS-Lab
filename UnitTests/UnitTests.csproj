@@ -16,6 +16,10 @@
     <PackageReference Include="NUnit3TestAdapter" Version="5.0.0" />
   </ItemGroup>
 
+  <!-- <ItemGroup>
+    <Compile Remove="BoundaryValueTests.cs;CauseEffectTests.cs;EquivalencePartitioningTests.cs;ManualMutantTests.cs;Mutants.cs" />
+  </ItemGroup> -->
+
 	<ItemGroup>
 	  <ProjectReference Include="..\TSS.csproj" />
 	</ItemGroup>
