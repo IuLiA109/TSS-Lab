@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "oDxyW2+oGX8=",
+  "dgSpecHash": "UAhjCo5Q414=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\UnitTests\\UnitTests.csproj",
+  "projectFilePath": "C:\\Users\\Iulia\\Desktop\\Tss2\\TSS-Lab\\UnitTests\\UnitTests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Iulia\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\Iulia\\.nuget\\packages\\microsoft.applicationinsights\\2.22.0\\microsoft.applicationinsights.2.22.0.nupkg.sha512",

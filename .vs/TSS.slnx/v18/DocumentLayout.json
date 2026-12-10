@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\",
+  "WorkspaceRootPath": "C:\\Users\\Iulia\\Desktop\\Tss2\\TSS-Lab\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9D993508-F90E-45CF-82E0-C46DAECBFA52}|UnitTests\\UnitTests.csproj|c:\\users\\iulia\\desktop\\tss\\tss-lab\\unittests\\equivalencepartitioningtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9D993508-F90E-45CF-82E0-C46DAECBFA52}|UnitTests\\UnitTests.csproj|solutionrelative:unittests\\equivalencepartitioningtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8630891B-666A-244A-C1C3-655726A50FE9}|TSS.csproj|c:\\users\\iulia\\desktop\\tss2\\tss-lab\\frauddetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8630891B-666A-244A-C1C3-655726A50FE9}|TSS.csproj|solutionrelative:frauddetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,14 +27,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "EquivalencePartitioningTests.cs",
-              "DocumentMoniker": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\UnitTests\\EquivalencePartitioningTests.cs",
-              "RelativeDocumentMoniker": "UnitTests\\EquivalencePartitioningTests.cs",
-              "ToolTip": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\UnitTests\\EquivalencePartitioningTests.cs",
-              "RelativeToolTip": "UnitTests\\EquivalencePartitioningTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPUAAABdAAAAAAAAAA==",
+              "Title": "FraudDetector.cs",
+              "DocumentMoniker": "C:\\Users\\Iulia\\Desktop\\Tss2\\TSS-Lab\\FraudDetector.cs",
+              "RelativeDocumentMoniker": "FraudDetector.cs",
+              "ToolTip": "C:\\Users\\Iulia\\Desktop\\Tss2\\TSS-Lab\\FraudDetector.cs",
+              "RelativeToolTip": "FraudDetector.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwD0AAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T22:02:45.851Z",
+              "WhenOpened": "2026-12-10T08:27:24.907Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

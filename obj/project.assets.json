@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\TSS.csproj",
+      "projectUniqueName": "C:\\Users\\Iulia\\Desktop\\Tss2\\TSS-Lab\\TSS.csproj",
       "projectName": "TSS",
-      "projectPath": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\TSS.csproj",
+      "projectPath": "C:\\Users\\Iulia\\Desktop\\Tss2\\TSS-Lab\\TSS.csproj",
       "packagesPath": "C:\\Users\\Iulia\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Iulia\\Desktop\\TSS\\TSS-Lab\\obj\\",
+      "outputPath": "C:\\Users\\Iulia\\Desktop\\Tss2\\TSS-Lab\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
